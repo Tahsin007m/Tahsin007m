@@ -9,8 +9,8 @@
 </div>
 <br>
 <div align="center">
-  <img height="200" src="https://github-readme-stats.shion.dev/api?username=Tahsin007m&theme=neon&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="200" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Tahsin007m&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Most Used Languages" />
+  <img width="372" src="https://github-readme-stats.shion.dev/api?username=Tahsin007m&theme=neon&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img width="293" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Tahsin007m&theme=neon&hide_border=false&layout=compact" alt="Most Used Languages" />
 </div>
 
 

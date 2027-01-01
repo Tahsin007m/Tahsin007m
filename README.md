@@ -1,41 +1,36 @@
-<h1 align="center">
-  <b><i><span style="font-family: Arial, sans-serif;">
-    Hey it's me Tahsin Reza😃
-  </span></i></b>
-</h1>
 
-<h2 align="center">Hey there! 👋 I'm Tahsin</h2>
-<h3 align="center">CSE Undergraduate | Aspiring Software Developer</h3>
+<!-- FIRST ROW: GITHUB STATS + MOST USED LANGUAGES -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tahsin007m&label=Profile%20Views&color=9b4de0&style=flat" />
-</p>
+<h2 align="center">📊 GitHub Dashboard</h2>
 
-<table width="100%">
+<div align="center">
+
+<table>
 <tr>
-<td width="58%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
-### GitHub Statistics
+<h3>GitHub Statistics</h3>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Tahsin007m&show_icons=true&theme=radical&hide_border=true&bg_color=000000&title_color=9b4de0&icon_color=9b4de0&text_color=ffffff" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Tahsin007m&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=000000&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF" />
 
 </td>
-<td width="42%" align="center" valign="middle">
 
-### Most Used Languages
+<td width="50%" align="center" valign="middle">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahsin007m&layout=compact&theme=radical&hide_border=true&bg_color=000000&title_color=9b4de0&text_color=ffffff&langs_count=8" />
+<h3>Most Used Languages</h3>
 
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-
-### GitHub Streak Stats
-
-<img width="65%" src="https://streak-stats.demolab.com?user=Tahsin007m&theme=radical&hide_border=true&background=000000&ring=9b4de0&fire=9b4de0&currStreakLabel=9b4de0" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahsin007m&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=000000&title_color=A855F7&text_color=FFFFFF&card_width=400" />
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<!-- SECOND ROW: STREAK STATS -->
+
+<h2>🔥 GitHub Streak Stats</h2>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Tahsin007m&theme=tokyonight&hide_border=true&background=000000&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=FFFFFF&dates=FFFFFF" />
+
+</div>

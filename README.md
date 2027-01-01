@@ -5,10 +5,9 @@
 <!-- FIRST ROW: STREAK STATS -->
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Tahsin007m&theme=neon&hide_border=false" alt="GitHub Streak" width = 600px />
+  <img src="https://streak-stats.demolab.com/?user=Tahsin007m&theme=neon&hide_border=false" alt="GitHub Streak" width = 670px />
 </div>
-
-
+<br>
 <div align="center">
   <img height="200" src="https://github-readme-stats.shion.dev/api?username=Tahsin007m&theme=neon&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <img height="200" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Tahsin007m&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Most Used Languages" />
